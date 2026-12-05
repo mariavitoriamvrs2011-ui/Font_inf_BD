@@ -265,6 +265,20 @@ Construir uma carreira na área de Análise de Dados, Business Intelligence e Ge
 
 Busco oportunidades para colocar meus conhecimentos em prática, participar de novos desafios e crescer profissionalmente, sempre com dedicação, curiosidade e vontade de aprender.
 
+
+##Prova 
+Realizei uma avaliação prática envolvendo Excel e Power BI, aplicando conhecimentos de organização, tratamento e análise de dados. Durante a atividade, desenvolvi visualizações gráficas, utilizei indicadores e explorei recursos de Business Intelligence para transformar dados em informações claras e relevantes.
+
+Essa experiência contribuiu para aprimorar minhas habilidades em análise de dados e visualização de informações.
+<img width="1917" height="850" alt="image" src="https://github.com/user-attachments/assets/ce5126b4-e294-417f-912d-0ac51baa3c87" />
+
+<img width="1433" height="760" alt="image" src="https://github.com/user-attachments/assets/c24aabcf-3d4c-46e8-acaa-742eec14bc49" />
+
+
+
+
+
+
 ## 🎓 Certificações e Conquistas
 
 🎓 Certificações e Conquistas
